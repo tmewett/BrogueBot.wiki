@@ -304,9 +304,9 @@ Returns the name of a layer of *cell* which has a tile with any of the given fla
 Returns *true* if it is known possible to move from *cell* in the given direction, and *false* otherwise. Only terrain is considered; that is, the function checks the destination cell tile is passable and no diagonal-blocking tiles like walls would obstruct the move. By "known possible" we mean that if we have insufficient information to determine whether the move is possible, the function returns *false*.
 
 [[hitprobability]]
-=== hitprobability(attacker, defender)
+=== hitprobability(defender[, attacker])
 
-The probability *attacker* hits *defender* when attacking, where both are full creature tables.
+The probability *attacker* hits *defender* when attacking, where both are full creature tables. *attacker* defaults to *rogue*.
 
 [[distancemap]]
 === distancemap(goals, blockflags[, monstersblock])
